@@ -1,8 +1,16 @@
 name: atmospheric_particles
-description: "A lightweight and customizable Flutter package for creating beautiful particle animations and atmospheric effects in the background of any widget."
-version: 1.1.0
+description: "Falling snow, snowfall and particle background effects for Flutter. Wrap any widget to add winter, Christmas or floating particle animations. Lightweight and customizable."
+version: 1.1.1
 homepage: https://github.com/fatihsonmez/atmospheric_particles
 repository: https://github.com/fatihsonmez/atmospheric_particles
+issue_tracker: https://github.com/fatihsonmez/atmospheric_particles/issues
+
+topics:
+  - snow
+  - particles
+  - animation
+  - background
+  - effects
 
 environment:
   sdk: '>=3.6.0 <4.0.0'

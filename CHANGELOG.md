@@ -1,3 +1,10 @@
+## [1.1.1]
+
+#### Docs
+* Added snow and winter presets to the README: gentle snowfall, blizzard, Christmas banner and snow in front of content.
+* Added a "More Effects" table (embers, fireflies, bubbles, starfield).
+* Improved the package description and added pub.dev topics (`snow`, `particles`, `animation`, `background`, `effects`) and an issue tracker link.
+
 ## [1.1.0]
 
 #### Fixed
